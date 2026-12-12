@@ -39,24 +39,7 @@ UPSTREAMS = [
         "scope": "cn",
         "format": "m3u",
     },
-    {
-        "name": "iptv-org-zho",
-        "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
-        "scope": "cn",
-        "format": "m3u",
-    },
-    {
-        "name": "zbds",
-        "url": "https://live.zbds.top/tv/iptv4.txt",
-        "scope": "cn",
-        "format": "txt",
-    },
-    {
-        "name": "alan08-cn",
-        "url": "https://raw.githubusercontent.com/Alan08Xb/IPTV-sources/main/output/china.m3u",
-        "scope": "cn",
-        "format": "m3u",
-    },
+  
 ]
 
 PROBE_TIMEOUT = 4.0
