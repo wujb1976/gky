@@ -33,12 +33,7 @@ UPSTREAMS = [
         "scope": "global",
         "format": "m3u",
     },
-    {
-        "name": "iptv-org-cn",
-        "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
-        "scope": "cn",
-        "format": "m3u",
-    },
+   
   
 ]
 
