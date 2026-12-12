@@ -28,7 +28,7 @@ from pathlib import Path
 # ---------- 上游源（开源社区维护的公开 FTA 源） ----------
 UPSTREAMS = [
     {
-        "name": "mytv-global",
+        "name": "zjhstack",
         "url": "https://gh-proxy.com/https://github.com/zjhstack/mytv-sources/blob/main/live-MediaTV-Fast.m3u",
         "scope": "global",
         "format": "m3u",
